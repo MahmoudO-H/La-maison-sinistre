@@ -1,0 +1,580 @@
+
+
+/*Css position*/
+
+/* body{
+background-color: blue;
+
+}
+
+div{
+
+background-color: aqua;
+border: 2px solid burlywood;
+padding: 30px;
+margin: 25px;
+top: 300px;
+left: 200px;
+}
+
+button{
+.styled:hover{
+
+    background-color: red;
+}
+
+} */
+
+/* p{
+    position: relative;
+
+}
+.grandeDivion{
+    position: relative;
+} */
+
+
+
+/*Aventure textuelle*/
+
+
+
+
+body{
+
+background-color: rgb(14, 10, 15);
+font-family: monospace; 
+}
+
+#menu{
+ position: relative;
+    left: 70px;
+    top: 50px;
+    background-color: rgba(0, 0, 0, 0.767);
+    text-align: center;
+    color: rgb(255, 81, 0);
+    font-size: 40px;
+
+}
+
+
+.titre {
+
+    background-color: rgba(0, 0, 0, 0.76);
+    color: rgb(255, 0, 0);
+    position: absolute;
+    top: 15px;
+    left: 45px;
+    height: auto;
+    font-size:45px ;
+  
+}
+.scene {
+    position: relative;
+    width: 800px;
+    height: 800px;
+    background-color: antiquewhite;
+    margin: 24px auto;
+    background:url("https://images.pexels.com/photos/923269/pexels-photo-923269.jpeg") center/cover;
+}
+
+#situation {
+position:absolute;
+left: 20px;
+right: 20px;
+bottom: 20px;
+text-align: center;
+color: azure;
+background-color: rgba(0, 0, 0, 0.76);
+padding: 12px 16px;
+}
+
+#commencer{
+    color: rgb(255, 0, 0);
+
+}
+
+
+#maison{
+
+    position: absolute;
+    left: 280px;
+    top: 380px;
+    background-color: rgba(0, 0, 0, 0.767);
+    text-align: center;
+    color: rgb(255, 0, 0);
+    font-size: 40px;
+}
+
+img {
+max-width: 100%
+
+}
+
+h3{
+color: rgba(136, 3, 3, 0.801);
+top: 60px;
+position: relative;
+font-size: 40px;
+left: 360px;
+position: relative;
+width: 600px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+
+h4{
+color: rgba(136, 3, 3, 0.801);
+top: 50px;
+position: relative;
+font-size: 40px;
+right: 320px;
+position: relative;
+width: 600px;
+
+
+}
+
+
+.image-text {
+
+position: absolute;
+}
+
+#continuer {
+
+position: absolute;
+    right: 300px;
+    top: 900px;
+    background-color: rgba(0, 0, 0, 0.767);
+    text-align: center;
+    color: rgb(255, 0, 0);
+    font-size: 50px;
+}
+
+#secret{
+position: absolute;
+    right: 10px;
+    top: 100px;
+    background-color: rgba(250, 250, 250, 0);
+    text-align: center;
+    color: rgb(238, 228, 228);
+    font-size: 10px;
+
+    
+}
+
+
+.scene_secret{
+background: url("https://images.pexels.com/photos/848573/pexels-photo-848573.jpeg") center/cover;
+position: relative;
+    width: 800px;
+    height: 800px;
+    background-color: antiquewhite;
+    margin: 24px auto;
+}
+
+h6{
+color: aliceblue;
+position: absolute;
+top: 300px;
+left: 320px;
+font-size: 25px;
+
+
+}
+
+.scene2 {
+    
+    position: relative;
+    width: 800px;
+    height: 800px;
+    background-color: antiquewhite;
+    margin: 24px auto;
+    background:url("https://images.pexels.com/photos/923269/pexels-photo-923269.jpeg") center/cover;
+}
+
+#fenetre{
+position: absolute;
+    left: 510px;
+    top: 500px;
+    background-color: rgba(0, 0, 0, 0.767);
+    text-align: center;
+    color: rgb(255, 0, 0);
+    font-size: 18px;
+
+}
+
+#porte {
+position: absolute;
+    left: 230px;
+    top: 550px;
+    background-color: rgba(0, 0, 0, 0.767);
+    text-align: center;
+    color: rgb(255, 0, 0);
+    font-size: 16px;
+
+
+}
+
+.scene3p{
+  position: relative;
+    width: 800px;
+    height: 800px;
+    background-color: antiquewhite;
+    margin: 24px auto;
+    background: url(https://images.pexels.com/photos/5385543/pexels-photo-5385543.jpeg) center/cover;
+
+}
+
+
+h2{
+color: rgb(255, 0, 0);
+text-align: center;
+bottom: 270px;
+position: relative;
+font-size: 100px;
+
+}
+
+#mort {
+position: absolute;
+    right: 150px;
+    top: 120px;
+    background-color: rgba(0, 0, 0, 0.767);
+    text-align: center;
+    color: rgb(255, 0, 0);
+    font-size: 60px;
+
+
+}
+
+#vécu{
+position: absolute;
+    right:150px;
+    top: 120px;
+    background-color: rgba(0, 0, 0, 0);
+    text-align: center;
+    color: rgb(132, 163, 190);
+    font-size: 60px;
+
+
+}
+
+
+.scene3fen{
+position: relative;
+    width: 800px;
+    height: 800px;
+    background-color: antiquewhite;
+    margin: 24px auto;
+    background: url(https://images.pexels.com/photos/162389/lost-places-old-decay-ruin-162389.jpeg) center/cover;
+}
+
+#porte1{
+position: relative;
+border: 2px solid rgba(116, 116, 116, 0);
+padding:45px;
+margin: 25px;
+top: 580px;
+right: 25px;
+padding-top: 200px;
+}
+
+#porte1:hover{
+    background-color: rgba(144, 156, 156, 0.342);
+}
+
+#porte2{
+position: relative;
+border: 2px solid rgba(116, 116, 116, 0);
+padding:45px;
+margin: 25px;
+top: 580px;
+left: 7px;
+padding-top: 150px;
+}
+
+#porte2:hover{
+    background-color:   rgba(144, 156, 156, 0.562);
+}
+
+#porte3{
+position: relative;
+
+border: 2px solid rgba(116, 116, 116, 0);
+padding:20px;
+margin: 5px;
+top: 580px;
+left: 7px;
+padding-top: 100px;
+}
+
+#porte3:hover{
+    background-color:rgba(144, 156, 156, 0.562); ;
+}
+
+.sceneporte1{
+position: relative;
+    width: 800px;
+    height: 800px;
+    background-color: antiquewhite;
+    margin: 24px auto;
+    background: url(https://images.pexels.com/photos/3051582/pexels-photo-3051582.jpeg) center/cover;
+}
+
+h5{
+color: rgba(255, 0, 0, 0.829);
+top: 50px;
+position: relative;
+font-size: 40px;
+left: 30px;
+width: 600px;    
+}  
+
+#suivre{
+position: relative;
+    left: 40px;
+    top: 50px;
+    background-color: rgba(0, 0, 0, 0);
+    text-align: center;
+    color: rgb(255, 0, 0);
+    font-size: 28px;
+}
+
+.scene5mort{
+  position: relative;
+    width: 800px;
+    height: 800px;
+    background-color: antiquewhite;
+    margin: 24px auto;
+    background: url(https://images.pexels.com/photos/5385543/pexels-photo-5385543.jpeg) center/cover;
+
+}
+
+
+#mort5{
+position: relative;
+    left: 150px;
+    top: 120px;
+    background-color: rgba(0, 0, 0, 0.767);
+    text-align: center;
+    color: rgb(255, 0, 0);
+    font-size: 60px;
+
+}
+
+h7{
+ color: rgb(255, 0, 0);
+text-align: center;
+bottom: 200px;
+position: relative;
+font-size: 100px;
+left: 650px;
+}
+
+h8{
+ color: rgb(255, 0, 0);
+text-align: center;
+bottom: 450px;
+position: relative;
+font-size: 25px;
+right: 50px;
+}
+
+#retourner{
+    position: relative;
+    right: 145px;
+    top: 100px;
+    background-color: rgba(0, 0, 0, 0);
+    text-align: center;
+    color: rgb(255, 0, 0);
+    font-size: 28px;
+}
+
+
+
+.sceneporte2{
+position: relative;
+    width: 800px;
+    height: 800px;
+    background-color: antiquewhite;
+    margin: 24px auto;
+    background: url(https://images.pexels.com/photos/11816755/pexels-photo-11816755.jpeg) center/cover;
+}
+
+h9{
+color: rgba(255, 0, 0, 0.829);
+top: 50px;
+position: relative;
+font-size: 40px;
+right:0px;  
+background-color: rgba(26, 25, 24, 0.733);
+}
+
+#manger{
+position: relative;
+    left: 340px;
+    top: 300px;
+    background-color: zrgba(0, 0, 0, 0.438);
+    text-align: center;
+    color: rgb(255, 0, 0);
+    font-size: 60px;
+
+
+}
+
+#mangerpas{
+position: relative;
+    left: 220px;
+    top: 380px;
+    background-color: rgba(0, 0, 0, 0);
+    text-align: center;
+    color: rgb(255, 0, 0);
+    font-size: 60px;
+
+}
+
+h10{
+color: rgba(255, 0, 0, 0.829);
+top: 50px;
+position: relative;
+font-size: 40px;
+right:0px;  
+background-color: rgba(26, 25, 24, 0.733);
+
+}
+
+h11{
+  color: rgb(255, 0, 0);
+text-align: center;
+bottom: 450px;
+position: relative;
+font-size: 25px;
+right: 50px;  
+}
+
+#retourner{
+position: relative;
+    right: 190px;
+    top: 90px;
+    background-color: rgba(0, 0, 0, 0);
+    text-align: center;
+    color: rgb(255, 0, 0);
+    font-size: 30px;
+
+}
+
+#retourner2{
+    position: relative;
+    left: 240px;
+    top: 300px;
+    background-color: rgba(0, 0, 0, 0);
+    text-align: center;
+    color: rgb(255, 0, 0);
+    font-size: 80px;
+}
+
+
+.sceneporte3{
+position: relative;
+    width: 800px;
+    height: 800px;
+    background-color: antiquewhite;
+    margin: 24px auto;
+    background: url(https://images.pexels.com/photos/217316/pexels-photo-217316.jpeg) center/contain no-repeat;
+}
+
+h12{
+color: rgba(255, 0, 0, 0.829);
+top: 50px;
+position: relative;
+font-size: 40px;
+right:0px;  
+background-color: rgba(26, 25, 24, 0);
+ 
+
+}
+
+button{
+padding: 20px;
+margin-top: 290px;
+margin-left: 225px;
+background-color: rgba(255, 30, 0, 0.76);
+}
+
+  div5{
+position: relative;
+background-color:   rgba(144, 156, 156, 0.562);
+border: 2px solid rgba(116, 116, 116, 0);
+padding:20px;
+margin: 2px;
+top: 580px;
+left: 150px;
+padding-top: 90px;
+padding-left: 110px;
+}
+
+  div6{
+position: relative;
+background-color:   rgba(144, 156, 156, 0.562);
+border: 2px solid rgba(116, 116, 116, 0);
+padding:20px;
+margin: 2px;
+top: 540px;
+left: 150px;
+padding-top: 90px;
+padding-left: 110px;
+}
+
+h13{
+color: rgba(255, 0, 0, 0.829);
+top: 380px;
+position: relative;
+font-size: 18px;
+right:40px;  
+background-color: rgba(26, 25, 24, 0);
+
+}
+
+.scenevrai{
+position: relative;
+    width: 800px;
+    height: 800px;
+    background-color: antiquewhite;
+    margin: 24px auto;
+    background: url(https://images.pexels.com/photos/10154532/pexels-photo-10154532.jpeg) center/contain no-repeat;
+
+}
+
+#vrai{
+position: relative;
+    left: 400px;
+    top: 120px;
+    background-color: rgba(0, 0, 0, 0.767);
+    text-align: center;
+    color: rgb(255, 0, 0);
+    font-size: 60px;
+
+}
+
+h14{
+color: rgba(216, 184, 5, 0.938);
+top: 600px;
+position: relative;
+font-size: 50px;
+right:20px;  
+background-color: rgba(204, 119, 33, 0.253);
+
+}
+
+h15{
+ color: rgba(255, 0, 0, 0.829);
+bottom: 700px;
+position: relative;
+font-size: 25px;
+left:500px;  
+background-color: rgba(26, 25, 24, 0.836);   
+}
+
